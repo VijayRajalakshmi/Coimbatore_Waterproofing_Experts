@@ -1,0 +1,168 @@
+{
+  "/images/services/wall-crack-inspection": {
+    "width": 612,
+    "height": 408,
+    "sources": [
+      {
+        "fmt": "avif",
+        "width": 480,
+        "src": "/images/services/wall-crack-inspection-480.avif"
+      },
+      {
+        "fmt": "webp",
+        "width": 480,
+        "src": "/images/services/wall-crack-inspection-480.webp"
+      },
+      {
+        "fmt": "avif",
+        "width": 612,
+        "src": "/images/services/wall-crack-inspection-612.avif"
+      },
+      {
+        "fmt": "webp",
+        "width": 612,
+        "src": "/images/services/wall-crack-inspection-612.webp"
+      }
+    ]
+  },
+  "/images/services/pu-injection-packers-concrete": {
+    "width": 400,
+    "height": 533,
+    "sources": [
+      {
+        "fmt": "avif",
+        "width": 400,
+        "src": "/images/services/pu-injection-packers-concrete-400.avif"
+      },
+      {
+        "fmt": "webp",
+        "width": 400,
+        "src": "/images/services/pu-injection-packers-concrete-400.webp"
+      }
+    ]
+  },
+  "/images/services/epoxy-floor-coating-application": {
+    "width": 344,
+    "height": 258,
+    "sources": [
+      {
+        "fmt": "avif",
+        "width": 344,
+        "src": "/images/services/epoxy-floor-coating-application-344.avif"
+      },
+      {
+        "fmt": "webp",
+        "width": 344,
+        "src": "/images/services/epoxy-floor-coating-application-344.webp"
+      }
+    ]
+  },
+  "/images/services/anti-corrosive-coating-spray-steel": {
+    "width": 800,
+    "height": 533,
+    "sources": [
+      {
+        "fmt": "avif",
+        "width": 480,
+        "src": "/images/services/anti-corrosive-coating-spray-steel-480.avif"
+      },
+      {
+        "fmt": "webp",
+        "width": 480,
+        "src": "/images/services/anti-corrosive-coating-spray-steel-480.webp"
+      },
+      {
+        "fmt": "avif",
+        "width": 800,
+        "src": "/images/services/anti-corrosive-coating-spray-steel-800.avif"
+      },
+      {
+        "fmt": "webp",
+        "width": 800,
+        "src": "/images/services/anti-corrosive-coating-spray-steel-800.webp"
+      }
+    ]
+  },
+  "/images/services/spalled-concrete-ceiling-exposed-rebar": {
+    "width": 1365,
+    "height": 1024,
+    "sources": [
+      {
+        "fmt": "avif",
+        "width": 480,
+        "src": "/images/services/spalled-concrete-ceiling-exposed-rebar-480.avif"
+      },
+      {
+        "fmt": "webp",
+        "width": 480,
+        "src": "/images/services/spalled-concrete-ceiling-exposed-rebar-480.webp"
+      },
+      {
+        "fmt": "avif",
+        "width": 960,
+        "src": "/images/services/spalled-concrete-ceiling-exposed-rebar-960.avif"
+      },
+      {
+        "fmt": "webp",
+        "width": 960,
+        "src": "/images/services/spalled-concrete-ceiling-exposed-rebar-960.webp"
+      }
+    ]
+  },
+  "/images/services/waterproofing-coat-wall-base": {
+    "width": 612,
+    "height": 410,
+    "sources": [
+      {
+        "fmt": "avif",
+        "width": 480,
+        "src": "/images/services/waterproofing-coat-wall-base-480.avif"
+      },
+      {
+        "fmt": "webp",
+        "width": 480,
+        "src": "/images/services/waterproofing-coat-wall-base-480.webp"
+      },
+      {
+        "fmt": "avif",
+        "width": 612,
+        "src": "/images/services/waterproofing-coat-wall-base-612.avif"
+      },
+      {
+        "fmt": "webp",
+        "width": 612,
+        "src": "/images/services/waterproofing-coat-wall-base-612.webp"
+      }
+    ]
+  },
+  "/images/services/joint-sealant-application": {
+    "width": 500,
+    "height": 281,
+    "sources": [
+      {
+        "fmt": "avif",
+        "width": 480,
+        "src": "/images/services/joint-sealant-application-480.avif"
+      },
+      {
+        "fmt": "webp",
+        "width": 480,
+        "src": "/images/services/joint-sealant-application-480.webp"
+      },
+      {
+        "fmt": "avif",
+        "width": 500,
+        "src": "/images/services/joint-sealant-application-500.avif"
+      },
+      {
+        "fmt": "webp",
+        "width": 500,
+        "src": "/images/services/joint-sealant-application-500.webp"
+      }
+    ]
+  },
+  "/images/brand/logo-coimbatore-waterproofing-experts": {
+    "width": 478,
+    "height": 235
+  }
+}
